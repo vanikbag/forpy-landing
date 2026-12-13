@@ -10,6 +10,17 @@
 <meta property="og:title" content="Всё для создания интернет-магазина">
 <meta property="og:description" content="Разработка Telegram-ботов и интернет-магазинов под ключ. Автоматизируем продажи и прием заявок за 5–7 дней 🚀">
 <meta property="og:type" content="website">
+<meta name="description" content="Разработка Telegram-ботов и интернет-магазинов под ключ. Автоматизируем продажи и прием заявок за 5–7 дней 🚀">
+<link rel="canonical" href="https://vanikbag.github.io/forpy-landing/">
+<meta property="og:url" content="https://vanikbag.github.io/forpy-landing/">
+<meta property="og:image" content="https://vanikbag.github.io/forpy-landing/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Всё для создания интернет-магазина">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Всё для создания интернет-магазина">
+<meta name="twitter:description" content="Разработка Telegram-ботов и интернет-магазинов под ключ. Автоматизируем продажи и прием заявок за 5–7 дней 🚀">
+<meta name="twitter:image" content="https://vanikbag.github.io/forpy-landing/og.png">
 <style>
   :root {
     color-scheme: dark;
@@ -50,6 +61,7 @@
     max-width: 420px;
     display: flex;
     justify-content: center;
+    margin-block: auto;
   }
 
   .card {
@@ -197,6 +209,47 @@
     .card { padding: 24px 16px 20px; }
     body { padding-left: calc(12px + env(safe-area-inset-left)); padding-right: calc(12px + env(safe-area-inset-right)); }
   }
+
+  @media (max-height: 740px) {
+    body {
+      padding-top: calc(8px + env(safe-area-inset-top));
+      padding-bottom: calc(8px + env(safe-area-inset-bottom));
+    }
+    .card { padding: 16px 16px 12px; }
+    .logo { width: 44px; height: 44px; margin-bottom: 8px; }
+    h1 { font-size: clamp(1.15rem, 5.5vw, 1.4rem); margin-bottom: 4px; }
+    .handle { margin-bottom: 6px; font-size: 0.85rem; }
+    .lead { font-size: 0.85rem; }
+    .cta { min-height: 44px; margin-top: 12px; padding: 10px 16px; }
+    .invite { margin-top: 8px; font-size: 0.8rem; }
+    .fallback { margin-top: 12px; padding-top: 10px; }
+    .fallback p { font-size: 0.82rem; line-height: 1.35; margin-bottom: 4px; }
+    .fallback h2 { margin-bottom: 4px; }
+    .link-btn { min-height: 40px; margin-top: 7px; padding: 8px 12px; }
+  }
+
+  @media (max-height: 600px) {
+    body {
+      padding-top: calc(6px + env(safe-area-inset-top));
+      padding-bottom: calc(6px + env(safe-area-inset-bottom));
+    }
+    .card { padding: 12px 12px 10px; }
+    .logo { display: none; }
+    h1 { margin-bottom: 2px; }
+    .cta { min-height: 40px; margin-top: 10px; padding: 8px 14px; }
+    .invite { font-size: 0.76rem; }
+    .fallback { margin-top: 10px; padding-top: 8px; }
+    .fallback p { font-size: 0.78rem; }
+    .link-btn { min-height: 36px; margin-top: 6px; padding: 6px 10px; }
+  }
+
+  @media (max-height: 480px) {
+    .card { padding: 12px 12px 10px; }
+    .links { flex-direction: row; gap: 8px; }
+    .link-btn { flex: 1; min-width: 0; min-height: 34px; }
+    #fallback p { display: none; }
+    .cta { min-height: 40px; }
+  }
 </style>
 </head>
 <body>
@@ -213,18 +266,32 @@
     <p class="handle">@forpyTelegaBot</p>
     <p class="lead">Разработка Telegram-ботов и интернет-магазинов под ключ. Автоматизируем продажи и прием заявок за 5–7 дней 🚀</p>
 
-    <a id="cta" class="cta" href="https://t.me/forpyTelegaBot">Открыть бота в Telegram</a>
+    <a id="cta" class="cta" href="https://t.me/forpyTelegaBot" target="_blank" rel="noopener">Открыть бота в Telegram</a>
+
+    <noscript>
+      <div class="fallback nojs">
+        <h2>JavaScript выключен</h2>
+        <p>Код приглашения из адреса страницы не передастся боту. Откройте бота по ссылке ниже.</p>
+        <a class="link-btn primary" href="https://telegram.org/dl" target="_blank" rel="noopener">Скачать Telegram</a>
+        <div class="links">
+          <a class="link-btn" href="https://web.telegram.org/a/#?tgaddr=tg%3A%2F%2Fresolve%3Fdomain%3DforpyTelegaBot" target="_blank" rel="noopener">Открыть в веб-версии</a>
+          <a class="link-btn" href="https://t.me/forpyTelegaBot" target="_blank" rel="noopener">Открыть страницу бота на t.me</a>
+        </div>
+      </div>
+    </noscript>
 
     <p id="invite" class="invite" hidden></p>
 
     <div id="fallback" class="fallback" aria-live="polite" hidden>
       <h2>Не открылось?</h2>
       <p>Похоже, Telegram не установлен или браузер не открыл приложение.</p>
-      <a id="download" class="link-btn primary" href="https://telegram.org/dl">Скачать Telegram</a>
+      <a id="download" class="link-btn primary" href="https://telegram.org/dl" target="_blank" rel="noopener">Скачать Telegram</a>
       <div class="links">
-        <a class="link-btn" href="https://web.telegram.org/a/">Открыть в веб-версии</a>
-        <a id="tme" class="link-btn" href="https://t.me/forpyTelegaBot">Открыть страницу на t.me</a>
+        <a id="web" class="link-btn" href="https://web.telegram.org/a/#?tgaddr=tg%3A%2F%2Fresolve%3Fdomain%3DforpyTelegaBot" target="_blank" rel="noopener">Открыть в веб-версии</a>
+        <a id="tme" class="link-btn" href="https://t.me/forpyTelegaBot" target="_blank" rel="noopener">Открыть страницу на t.me</a>
       </div>
+      <p class="web-hint">Веб-версия попросит войти в аккаунт Telegram</p>
+      <p id="webnote" hidden></p>
     </div>
   </section>
 </main>
@@ -266,14 +333,19 @@
   var invite = document.getElementById('invite');
   var fallback = document.getElementById('fallback');
   var download = document.getElementById('download');
+  var web = document.getElementById('web');
   var tme = document.getElementById('tme');
+  var webnote = document.getElementById('webnote');
 
   cta.href = httpsUrl;
   tme.href = httpsUrl;
+  web.href = 'https://web.telegram.org/a/#?tgaddr=' + encodeURIComponent(tgUrl);
 
   if (code) {
     invite.textContent = 'Код приглашения: ' + code + ' — он будет передан боту при запуске.';
     invite.hidden = false;
+    webnote.textContent = 'Код: ' + code + ' — он передастся боту автоматически, если веб-версия его примет; иначе отправьте его вручную';
+    webnote.hidden = false;
   }
 
   var ua = navigator.userAgent || '';
@@ -281,6 +353,9 @@
     download.href = 'https://telegram.org/dl/android';
     download.textContent = 'Скачать Telegram для Android';
   } else if (/iPhone|iPad|iPod/i.test(ua)) {
+    download.href = 'https://telegram.org/dl/ios';
+    download.textContent = 'Скачать Telegram для iPhone и iPad';
+  } else if (/Macintosh/i.test(ua) && (navigator.maxTouchPoints || 0) > 1) {
     download.href = 'https://telegram.org/dl/ios';
     download.textContent = 'Скачать Telegram для iPhone и iPad';
   } else if (/Windows/i.test(ua)) {
@@ -298,16 +373,37 @@
   }
 
   var OPEN_TIMEOUT = 2500;
+  var STORAGE_KEY = 'forpy-fallback-visible';
+  var motionReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var timer = null;
   var awaitingFocus = false;
   var blurred = false;
+
+  function readFlag() {
+    try { return window.sessionStorage.getItem(STORAGE_KEY) === '1'; } catch (e) { return false; }
+  }
+
+  function setFlag() {
+    try { window.sessionStorage.setItem(STORAGE_KEY, '1'); } catch (e) {}
+  }
+
+  function clearFlag() {
+    try { window.sessionStorage.removeItem(STORAGE_KEY); } catch (e) {}
+  }
 
   function hideFallback() {
     fallback.hidden = true;
   }
 
-  function showFallback() {
+  function showFallback(options) {
+    options = options || {};
     fallback.hidden = false;
+    if (options.persist) setFlag();
+    if (options.scroll) {
+      requestAnimationFrame(function () {
+        fallback.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: motionReduced ? 'auto' : 'smooth' });
+      });
+    }
   }
 
   function cancelTimer() {
@@ -318,7 +414,9 @@
   }
 
   cta.addEventListener('click', function (event) {
+    if (event.button !== 0) return;
     event.preventDefault();
+    clearFlag();
     hideFallback();
     cancelTimer();
     awaitingFocus = false;
@@ -331,7 +429,7 @@
       var visible = document.visibilityState === 'visible';
       var focused = document.hasFocus();
       if (visible && (!blurred || focused)) {
-        showFallback();
+        showFallback({ persist: true, scroll: true });
       } else {
         awaitingFocus = true;
       }
@@ -343,6 +441,14 @@
       cancelTimer();
       awaitingFocus = false;
       hideFallback();
+    } else if (readFlag()) {
+      showFallback();
+    }
+  });
+
+  window.addEventListener('pageshow', function (event) {
+    if (event.persisted && readFlag()) {
+      showFallback();
     }
   });
 
@@ -362,6 +468,10 @@
       showFallback();
     }
   });
+
+  if (readFlag()) {
+    showFallback();
+  }
 })();
 </script>
 </body>
