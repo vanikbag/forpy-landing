@@ -85,15 +85,10 @@
     width: 64px;
     height: 64px;
     margin: 0 auto 16px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display: block;
     border-radius: 50%;
-    background: rgba(42, 171, 238, 0.14);
-    color: var(--accent);
+    object-fit: cover;
   }
-
-  .logo svg { display: block; }
 
   h1 {
     margin: 0 0 6px;
@@ -216,7 +211,7 @@
       padding-bottom: calc(8px + env(safe-area-inset-bottom));
     }
     .card { padding: 16px 16px 12px; }
-    .logo { width: 44px; height: 44px; margin-bottom: 8px; }
+    .logo { width: 56px; height: 56px; margin-bottom: 8px; }
     h1 { font-size: clamp(1.15rem, 5.5vw, 1.4rem); margin-bottom: 4px; }
     .handle { margin-bottom: 6px; font-size: 0.85rem; }
     .lead { font-size: 0.85rem; }
@@ -234,7 +229,7 @@
       padding-bottom: calc(6px + env(safe-area-inset-bottom));
     }
     .card { padding: 12px 12px 10px; }
-    .logo { display: none; }
+    .logo { width: 44px; height: 44px; margin-bottom: 6px; }
     h1 { margin-bottom: 2px; }
     .cta { min-height: 40px; margin-top: 10px; padding: 8px 14px; }
     .invite { font-size: 0.76rem; }
@@ -255,12 +250,7 @@
 <body>
 <main>
   <section class="card">
-    <div class="logo" aria-hidden="true">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-        <path d="M21 3 10.5 13.5"></path>
-        <path d="M21 3l-6.5 18-4-8-8-4L21 3z"></path>
-      </svg>
-    </div>
+    <img class="logo" src="bot-avatar.jpg" alt="@forpyTelegaBot" width="320" height="320">
 
     <h1>Всё для создания интернет-магазина</h1>
     <p class="handle">@forpyTelegaBot</p>
