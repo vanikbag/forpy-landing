@@ -285,7 +285,7 @@
     </div>
 
     <div class="links">
-      <a id="support" class="link-btn" href="https://t.me/forpyTelegaBot?start=support" target="_blank" rel="noopener">Есть вопрос? Напишите в поддержку</a>
+      <a id="support" class="link-btn" href="https://t.me/forpyTelegaSupportBot?start=support" target="_blank" rel="noopener">Есть вопрос? Напишите в поддержку</a>
     </div>
   </section>
 </main>
@@ -295,6 +295,7 @@
   'use strict';
 
   var BOT = 'forpyTelegaBot';
+  var SUPPORT_BOT = 'forpyTelegaSupportBot';
   var CODE_RE = /^[A-Za-z0-9_-]{1,64}$/;
 
   function firstToken(value) {
@@ -334,7 +335,7 @@
 
   cta.href = httpsUrl;
   tme.href = httpsUrl;
-  if (support) support.href = 'https://t.me/' + BOT + '?start=support';
+  if (support) support.href = 'https://t.me/' + SUPPORT_BOT + '?start=support';
   web.href = 'https://web.telegram.org/a/#?tgaddr=' + encodeURIComponent(tgUrl);
 
   if (code) {
