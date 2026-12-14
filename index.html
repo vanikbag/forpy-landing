@@ -283,6 +283,10 @@
       <p class="web-hint">Веб-версия попросит войти в аккаунт Telegram</p>
       <p id="webnote" hidden></p>
     </div>
+
+    <div class="links">
+      <a id="support" class="link-btn" href="https://t.me/forpyTelegaBot?start=support" target="_blank" rel="noopener">Есть вопрос? Напишите в поддержку</a>
+    </div>
   </section>
 </main>
 
@@ -326,9 +330,11 @@
   var web = document.getElementById('web');
   var tme = document.getElementById('tme');
   var webnote = document.getElementById('webnote');
+  var support = document.getElementById('support');
 
   cta.href = httpsUrl;
   tme.href = httpsUrl;
+  if (support) support.href = 'https://t.me/' + BOT + '?start=support';
   web.href = 'https://web.telegram.org/a/#?tgaddr=' + encodeURIComponent(tgUrl);
 
   if (code) {
