@@ -1,0 +1,22 @@
+# Секреты
+.env
+.env.*
+*.key
+*.pem
+
+# Окружения Python
+__pycache__/
+.venv/
+venv/
+
+# Зависимости Node (если появятся)
+node_modules/
+
+# Логи и кэши
+*.log
+.cache/
+.pytest_cache/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
